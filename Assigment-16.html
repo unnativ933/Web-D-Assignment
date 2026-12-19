@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select, Textarea and Buttons</title>
+</head>
+<body>
+
+    <div style="border: 1px solid lightgreen; padding: 25px; width: 525px;">
+
+        <form>
+            <label for="course">Course:</label>
+
+            <select id="course" name="course">
+                <option>BCA</option>
+                <option selected>ECE</option>
+                <option>CSE</option>
+                <option>AIML</option>
+            </select>
+
+            <br><br>
+
+            <label for="feedback">Feedback:</label>
+            <br>
+
+            <textarea id="feedback" name="feedback"
+            rows="4" cols="35"
+            placeholder="Write here..."></textarea>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+
+            <button type="reset">Reset</button>
+
+            <button type="button" onclick="alert('Button Clicked!')">
+                Click Me
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
